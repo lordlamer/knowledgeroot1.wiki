@@ -65,5 +65,5 @@ XXX
 
 ## Support
 * [Bug Reports](https://github.com/lordlamer/knowledgeroot1/issues)
-* [Mailinglists](​http://lists.knowledgeroot.org)
 * [Forum](http://forum.linuxdelta.de)
+* [Mailinglists](http://lists.knowledgeroot.org)
