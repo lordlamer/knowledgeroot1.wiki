@@ -4,7 +4,8 @@
 
 ## Changelog
 
-XXX
+* added libsecure, tinymce and fckeditor as core extensions
+* added php7+ support
 
 ## Installation
 
