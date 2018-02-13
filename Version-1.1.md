@@ -64,6 +64,6 @@ XXX
 * enable libsecurity 
 
 ## Support
-
-[Mailinglists](​http://lists.knowledgeroot.org)
-[Forum](http://forum.linuxdelta.de)
+* [Bug Reports](https://github.com/lordlamer/knowledgeroot1/issues)
+* [Mailinglists](​http://lists.knowledgeroot.org)
+* [Forum](http://forum.linuxdelta.de)
