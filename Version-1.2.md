@@ -1,10 +1,18 @@
 ## Download
 
-[knowledgeroot-1.1](http://download.knowledgeroot.org/knowledgeroot-1.2.tar.gz)
+[knowledgeroot-1.2](http://download.knowledgeroot.org/knowledgeroot-1.2.tar.gz)
 
 ## Changelog
 
-* 
+* complete new layout with bootstrap4 for
+ * content listing
+ * default layout
+ * login
+ * options page
+* removed right click context menues
+* removed tree drag and drop
+* fix regex problems in libsecure
+
 
 ## Installation
 
